@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+body {
+  background: #0f0f16;
+  color: #fff;
+  font-family: "Segoe UI", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+}
+
+.snap-container {
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #3a3a46 #11121b;
+}
+
+.snap-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.snap-container::-webkit-scrollbar-track {
+  background: #11121b;
+}
+
+.snap-container::-webkit-scrollbar-thumb {
+  background: #3a3a46;
+  border-radius: 9999px;
+}
+
+.snap-container::-webkit-scrollbar-thumb:hover {
+  background: #525261;
+}
+
+.snap-card {
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+}
